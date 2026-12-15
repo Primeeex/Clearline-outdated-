@@ -1,0 +1,8 @@
+{
+  "name": "Clearline",
+  "description": "Offline-first open-source quit smoking and vaping companion with health recovery milestones, SOS craving toolkit, trigger analytics, and Android source (me.preonic.clearline).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clearline</string>
+    <string name="widget_compact_label">Clearline — Compact Counter</string>
+    <string name="widget_compact_description">Shows days smoke-free and total money saved at a glance.</string>
+    <string name="widget_dashboard_label">Clearline — Full Dashboard &amp; SOS</string>
+    <string name="widget_dashboard_description">Shows smoke-free duration, units avoided, money saved, next milestone, and instant SOS button.</string>
+    <string name="notification_channel_milestones">Health &amp; Time Milestones</string>
+    <string name="notification_channel_pledges">Daily Pledges &amp; Reflections</string>
+    <string name="notification_channel_cravings">Smart Craving Support</string>
+    <string name="medical_disclaimer">Health recovery timelines and life-regained calculations are educational estimates based on published WHO, CDC, and American Cancer Society research. They are not medical advice, diagnosis, or treatment. Consult a healthcare professional for personalized medical guidance.</string>
+</resources>
